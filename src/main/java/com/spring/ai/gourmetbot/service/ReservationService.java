@@ -103,7 +103,7 @@ public class ReservationService {
 
         reservationRepo.save(res);
 
-        return String.format("예약이 확정되었습니다! 예약번호 [#%d]. %s님을 %d번 테이블(%s)로 모시겠습니다.",
+        return String.format("예약이 확정되었습니다! \n예약번호 [#%d]. %s님을 %d번 테이블(%s)로 모시겠습니다.",
                 res.getId(), name, table.getId(), table.getType());
     }
     // [Logic 3] CRM 조회: 단순 식별용
